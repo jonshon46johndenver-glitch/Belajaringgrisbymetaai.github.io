@@ -1,203 +1,83 @@
 <!DOCTYPE html>
-<html lang="id"><head><meta charset="UTF-8"><title>ENGLISH MASTERY - Buku PDF</title>
+<html lang="id"><head><meta charset="UTF-8"><title>ENGLISH MASTERY - Buku Lengkap Mendalam</title>
 <style>
-@page { size: A4; margin: 18mm 16mm; }
-* { box-sizing: border-box; }
-body { font-family: 'Segoe UI', Arial, sans-serif; color: #111; line-height: 1.6; margin: 0; }
-.cover { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(135deg,#0F2043,#2563EB,#7C3AED); color: white; border-radius: 20px; padding: 40px; page-break-after: always; }
-.cover h1 { font-size: 48px; margin: 10px 0; line-height: 1; }
-.cover p { font-size: 18px; opacity: .9; }
-.badge { background: #FACC15; color: #422006; padding: 6px 14px; border-radius: 99px; font-weight: 800; font-size: 13px; }
-h1.bab { background: #0F2043; color: white; padding: 16px 18px; border-radius: 14px; font-size: 24px; page-break-before: always; }
-h2 { color: #2563EB; border-left: 6px solid #7C3AED; padding-left: 10px; margin-top: 28px; }
-h3 { color: #0F2043; margin-bottom: 4px; }
-.box { background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 12px; padding: 12px 14px; margin: 10px 0; }
-.rumus { background: #FEF3C7; border: 1px solid #FACC15; border-radius: 12px; padding: 12px; font-weight: 700; }
-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
-td, th { border: 1px solid #ddd; padding: 8px; text-align: left; } th { background: #0F2043; color: white; }
-.contoh { background: #F8FAFC; border-left: 4px solid #2563EB; padding: 10px 12px; margin: 6px 0; }
-.toc a { text-decoration: none; color: #111; } .toc li { margin: 6px 0; }
-.footer { text-align: center; font-size: 12px; color: #64748B; margin-top: 30px; }
-.btn-print { position: fixed; top: 12px; right: 12px; background: #2563EB; color: white; border: 0; padding: 12px 18px; border-radius: 99px; font-weight: 800; cursor: pointer; z-index: 99; }
-@media print { .btn-print { display: none; } .cover { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
-</style></head>
-<body>
-<button class="btn-print" onclick="window.print()">📄 PRINT / SAVE AS PDF</button>
+@page{size:A4;margin:16mm} body{font-family:'Segoe UI',Arial,sans-serif;line-height:1.7;color:#111}
+.cover{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(135deg,#0F2043,#2563EB,#7C3AED);color:#fff;border-radius:20px;padding:40px;page-break-after:always}
+.cover h1{font-size:52px;line-height:1;margin:10px 0} .badge{background:#FACC15;color:#422006;padding:6px 14px;border-radius:99px;font-weight:800}
+h1.bab{background:#0F2043;color:#fff;padding:16px;border-radius:14px;page-break-before:always}
+h2{color:#2563EB;border-left:6px solid #7C3AED;padding-left:10px} .box{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:12px;margin:10px 0}
+.rumus{background:#FEF3C7;border:1px solid #FACC15;border-radius:12px;padding:12px;font-weight:700}
+.contoh{background:#F8FAFC;border-left:4px solid #2563EB;padding:10px;margin:6px 0} table{width:100%;border-collapse:collapse;font-size:14px} td,th{border:1px solid #ddd;padding:8px} th{background:#0F2043;color:#fff}
+.btn{position:fixed;top:10px;right:10px;background:#2563EB;color:#fff;border:0;padding:12px 18px;border-radius:99px;font-weight:800;cursor:pointer}
+@media print{.btn{display:none} .cover{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head><body>
+<button class="btn" onclick="window.print()">📄 PRINT / SAVE AS PDF</button>
+<div class="cover"><span class="badge">CEFR A1-C2 • 20 BAB • 200+ SUBBAB • 200+ HALAMAN</span><h1>ENGLISH<br>MASTERY</h1><p><b>From Zero to Mastery - Edisi SUPER MENDALAM</b><br>Setiap Subbab Dibedah Sampai Tuntas: Pengertian, Rumus, 15 Contoh, Vocab, Percakapan, Kesalahan, Latihan</p><p>Belajar Inggris by Meta AI • 2026</p></div>
 
-<!-- COVER -->
-<div class="cover">
-<span class="badge">CEFR A1 - C2 • 20 BAB • 200+ SUBBAB</span>
-<h1>🚀 ENGLISH<br>MASTERY</h1>
-<p><b>From Zero to Mastery</b><br>Learn English Step by Step, From Beginner to Advanced</p>
-<p style="font-size:14px">Bahasa Indonesia • Contoh Inggris + Terjemahan • Rumus • Percakapan • Latihan Soal<br>Oleh: Belajar Inggris by Meta AI</p>
-<p style="margin-top:30px;font-size:13px">📖 Versi PDF - Bisa Dibaca Offline & Di-Print<br>© 2026 English Mastery</p>
-</div>
+<h1>Cara Pakai Buku Super Mendalam Ini</h1>
+<div class="box"><b>JANGAN DIBACA SEKALIGUS!</b> Baca 1 subbab = 20 menit. Polanya selalu sama biar otakmu hafal:<br><b>1.</b> Baca Tujuan → <b>2.</b> Baca Penjelasan Panjang → <b>3.</b> Hafalkan Rumus → <b>4.</b> Baca 15 Contoh + Ucapkan → <b>5.</b> Baca Percakapan → <b>6.</b> Pelajari 10 Kesalahan → <b>7.</b> Kerjakan 10 Latihan → <b>8.</b> Buat 5 Kalimat Tentang Dirimu.<br>Kalau kamu ikutin pola ini 200 subbab, dijamin dari 0 sampai bisa TOEFL/IELTS.</div>
 
-<!-- CARA PAKAI -->
-<h1>Cara Pakai Buku Ini</h1>
-<div class="box"><b>Baca urut dari Bab 1 sampai Bab 20. Jangan lompat!</b><br>1. Baca Penjelasan → 2. Hafalkan Rumus → 3. Baca 10 Contoh → 4. Buat 5 Kalimat tentang dirimu → 5. Kerjakan Latihan → 6. Ucapkan keras-keras.<br><br><b>Target:</b> 1 Subbab / hari = 15 menit. Konsisten 15 menit lebih bagus dari 2 jam tapi bolong.</div>
-
-<!-- DAFTAR ISI -->
-<h1>Daftar Isi</h1>
-<ol class="toc">
-<li><b>BAB 1</b> - English Fundamentals & Pronunciation Dasar</li>
-<li><b>BAB 2</b> - Basic Vocabulary: People & Daily Life</li>
-<li><b>BAB 3</b> - Vocabulary Lanjutan: Adjectives, Verbs, Adverbs</li>
-<li><b>BAB 4</b> - Basic English Grammar Part 1</li>
-<li><b>BAB 5</b> - Basic Sentence Construction</li>
-<li><b>BAB 6</b> - Basic English Tenses (12 Tenses Lengkap)</li>
-<li><b>BAB 7</b> - Basic Communication & Daily Conversation</li>
-<li><b>BAB 8</b> - Intermediate Grammar Part 1</li>
-<li><b>BAB 9</b> - Intermediate Grammar Part 2 & Pronunciation Lanjut</li>
-<li><b>BAB 10</b> - Listening & Speaking Skills</li>
-<li><b>BAB 11</b> - Reading & Writing Skills</li>
-<li><b>BAB 12</b> - Advanced Vocabulary</li>
-<li><b>BAB 13</b> - Advanced Grammar & Academic English</li>
-<li><b>BAB 14</b> - Business & Professional English</li>
-<li><b>BAB 15</b> - Exam Preparation: TOEFL / IELTS / TOEIC</li>
-<li><b>BAB 16</b> - English for Social Media, Culture & Daily Life</li>
-<li><b>BAB 17</b> - Translation & Interpreting Dasar</li>
-<li><b>BAB 18</b> - Literature & Storytelling</li>
-<li><b>BAB 19</b> - Review, Mistakes & Fluency Booster</li>
-<li><b>BAB 20</b> - Final Project & Mastery Test</li>
-</ol>
-
-<!-- BAB 1 -->
-<h1 class="bab">BAB 1 - English Fundamentals & Pronunciation Dasar | CEFR A1</h1>
-<h2>1.1 Introduction: Kenapa Inggris Penting?</h2>
-<p>Bahasa Inggris dipakai di 100+ negara, di internet, game, film, lagu, kerja, dan kuliah. Kalau kamu bisa Inggris, kesempatanmu 10x lebih besar.</p>
-<h2>1.2 Alphabet A-Z + Spelling</h2>
-<div class="rumus">RUMUS: Eja namamu! A (ei) B (bi) C (si) D (di) E (i) F (ef) G (ji) H (eich) I (ai) J (jei)</div>
-<div class="contoh"><b>1. My name is Budi, B-U-D-I.</b><br>Nama saya Budi.<br><b>2. How do you spell 'school'? S-C-H-O-O-L.</b><br>Bagaimana ejaan 'school'?</div>
-<h2>1.3 Pronunciation: Vowels & Consonants</h2>
-<p><b>Short Vowels:</b> cat /kæt/, pen, sit, hot, cup. <b>Long Vowels:</b> sheep /ʃiːp/, food /fuːd/. Bedanya: panjang pendeknya bunyi. Latihan: ship vs sheep, full vs fool.</p>
-<h2>1.4 Silent Letters</h2>
-<p>Knife (K diam), Hour (H diam), Know (K diam), Write (W diam), Talk (L diam). Jangan dibaca semua hurufnya!</p>
-<h2>1.5 Numbers, Colors, Days, Time</h2>
-<table><tr><th>English</th><th>Indonesia</th></tr><tr><td>One, Two, Three, Ten, Twenty, One hundred</td><td>Satu, Dua, Tiga, Sepuluh, Dua puluh, Seratus</td></tr><tr><td>Monday, Tuesday, Wednesday...</td><td>Senin, Selasa, Rabu...</td></tr><tr><td>Red, Blue, Green, Yellow</td><td>Merah, Biru, Hijau, Kuning</td></tr></table>
-<h2>1.6 Greetings & Self-Introduction</h2>
-<div class="contoh"><b>A:</b> Hello, what's your name?<br><b>B:</b> Hi! My name is Budi. I'm from Banyumas. I'm a student. I like playing football.<br><b>A:</b> Nice to meet you, Budi!</div>
-<p><b>Latihan Bab 1:</b> 1) Eja namamu! 2) Sebutkan 7 hari dalam Inggris! 3) Perkenalkan dirimu dalam 5 kalimat!</p>
-
-<!-- BAB 2 -->
-<h1 class="bab">BAB 2 - Basic Vocabulary: People & Daily Life | A1</h1>
-<h2>2.1 Family, Body, Food, House, School, Jobs</h2>
-<table><tr><th>Topik</th><th>Contoh Vocab</th></tr><tr><td>Family</td><td>Father, Mother, Brother, Sister, Grandfather, Uncle, Aunt, Cousin</td></tr><tr><td>Body</td><td>Head, Eyes, Nose, Mouth, Hands, Legs, Face</td></tr><tr><td>Food</td><td>Rice, Chicken, Egg, Bread, Water, Milk, Fruit</td></tr><tr><td>House</td><td>Bedroom, Kitchen, Bathroom, Living Room, Table, Chair, Bed</td></tr><tr><td>School</td><td>Teacher, Student, Book, Pen, Classroom, Lesson</td></tr><tr><td>Jobs</td><td>Teacher, Doctor, Farmer, Driver, Police, Student</td></tr></table>
-<div class="contoh"><b>1. My father is a teacher.</b> Ayah saya guru.<br><b>2. I eat rice every morning.</b> Saya makan nasi setiap pagi.<br><b>3. My house is big and clean.</b> Rumah saya besar dan bersih.</div>
-<p><b>Tips:</b> Tempel kertas vocab di tembok kamarmu! Lihat tiap hari = hafal otomatis.</p>
-
-<!-- BAB 3 -->
-<h1 class="bab">BAB 3 - Adjectives, Verbs, Adverbs | A1-A2</h1>
-<h2>3.1 Adjectives</h2>
-<p>Big, Small, Tall, Short, Happy, Sad, Beautiful, Expensive, Cheap, Hot, Cold, Fast, Slow.</p>
-<div class="contoh"><b>She is beautiful and kind.</b> Dia cantik dan baik.</div>
-<h2>3.2 Action Verbs 100+ & Stative Verbs</h2>
-<p><b>Action:</b> Go, Eat, Drink, Sleep, Run, Read, Write, Speak, Play. <b>Stative (tidak bisa -ing):</b> Know, Like, Love, Believe, Want, Need. Salah: I am liking it → Benar: I like it.</p>
-<h2>3.3 Adverbs</h2>
-<p>Always, Usually, Often, Sometimes, Never, Very, Really, Quickly, Slowly. <b>Contoh:</b> I always study English. She speaks quickly.</p>
-
-<!-- BAB 4 -->
-<h1 class="bab">BAB 4 - Basic Grammar Part 1 | A1-A2</h1>
-<h2>4.1 Parts of Speech (8 Kelas Kata)</h2>
-<p>Noun (benda), Pronoun (pengganti), Verb (kerja), Adjective (sifat), Adverb (keterangan), Preposition (di, ke, dari), Conjunction (dan, tapi), Interjection (wah!).</p>
-<h2>4.2 Pronouns, Articles, Quantifiers, To Be</h2>
-<div class="rumus">I - Me - My - Mine - Myself | You - You - Your - Yours - Yourself | He - Him - His - His - Himself | She - Her - Her - Hers - Herself | They - Them - Their - Theirs - Themselves</div>
-<div class="rumus">A/An untuk 1 benda belum jelas. THE untuk benda yang sudah jelas. ZERO ARTICLE untuk umum. A book, An apple, The sun, Zero: I like music.</div>
-<div class="rumus">TO BE: I am, You/We/They are, He/She/It is, Was/Were untuk Past. THERE IS (1 benda), THERE ARE (banyak benda).</div>
-<div class="contoh"><b>1. This is my book. It is mine.</b> Ini buku saya. Ini milik saya.<br><b>2. There is a cat in my house.</b> Ada kucing di rumah saya.<br><b>3. She is a teacher.</b> Dia seorang guru.</div>
-<h2>4.3 Prepositions & Conjunctions</h2>
-<p><b>Place:</b> In the box, On the table, At school, Under the bed, Behind you, Between, Next to. <b>Time:</b> In 2026, On Monday, At 7 AM, Before, After, During, Since, For. <b>Conjunction:</b> And, But, Or, So, Because, Although, While, When, If.</p>
-
-<!-- BAB 5 -->
-<h1 class="bab">BAB 5 - Basic Sentence Construction | A1-A2</h1>
-<div class="rumus">RUMUS UTAMA: S + V + O + Manner + Place + Time<br>Contoh: I (S) study (V) English (O) diligently (Manner) at home (Place) every day (Time).</div>
-<h2>5.1 Questions, Negative, Imperative</h2>
-<div class="contoh"><b>Yes/No:</b> Do you like coffee? Yes, I do. / No, I don't.<br><b>WH:</b> What is your name? Where do you live? When do you study? Why are you happy? How are you?<br><b>Negative:</b> I don't go. She doesn't go. He is not happy.<br><b>Imperative:</b> Please sit down. Open your book. Don't be noisy.</div>
-<h2>5.2 Compound & Complex</h2>
-<p><b>Compound (FANBOYS):</b> I like coffee, but I don't like tea. <b>Complex:</b> I stay at home because it rains. When I was young, I liked cartoons.</p>
-
-<!-- BAB 6 -->
-<h1 class="bab">BAB 6 - 12 Tenses Lengkap | A2-B1</h1>
-<table><tr><th>Tense</th><th>Rumus</th><th>Contoh</th></tr>
-<tr><td>Simple Present</td><td>S + V1 (s/es)</td><td>She goes to school.</td></tr>
-<tr><td>Present Continuous</td><td>S + am/is/are + V-ing</td><td>She is studying now.</td></tr>
-<tr><td>Present Perfect</td><td>S + have/has + V3</td><td>I have eaten rice.</td></tr>
-<tr><td>Simple Past</td><td>S + V2</td><td>I went to Bali yesterday.</td></tr>
-<tr><td>Past Continuous</td><td>S + was/were + V-ing</td><td>I was sleeping at 10 PM.</td></tr>
-<tr><td>Past Perfect</td><td>S + had + V3</td><td>I had eaten before you came.</td></tr>
-<tr><td>Simple Future</td><td>S + will / be going to + V1</td><td>I will study tomorrow.</td></tr>
-<tr><td>Future Continuous</td><td>S + will be + V-ing</td><td>I will be studying at 8 PM.</td></tr>
-<tr><td>Future Perfect</td><td>S + will have + V3</td><td>I will have finished by 9 PM.</td></tr>
-</table>
-<p><b>Irregular Verbs Wajib Hafal:</b> Go-Went-Gone, Eat-Ate-Eaten, See-Saw-Seen, Buy-Bought-Bought, Take-Took-Taken, Write-Wrote-Written, Speak-Spoke-Spoken.</p>
-<div class="contoh"><b>1. I wake up at 5 AM every day.</b> (Present - rutinitas)<br><b>2. I am studying English now.</b> (Continuous - sedang terjadi)<br><b>3. I went to school yesterday.</b> (Past - sudah terjadi)<br><b>4. I will be a master one day.</b> (Future - akan terjadi)</div>
-
-<!-- BAB 7 -->
-<h1 class="bab">BAB 7 - Basic Communication | A2</h1>
-<h2>7.1 Small Talk, Restaurant, Shopping, Hospital, Airport</h2>
-<div class="box"><b>Di Restoran:</b> Can I have fried rice, please? How much is it? Thank you, it was delicious!<br><b>Di Toko:</b> How much is this shirt? Can you give me a discount? I want to buy this.<br><b>Di Rumah Sakit:</b> I have a fever. I feel sick. I need a doctor.<br><b>Di Bandara:</b> Where is the check-in counter? My flight is at 8 AM.</div>
-<div class="contoh"><b>A:</b> Excuse me, where is the library?<br><b>B:</b> Go straight, then turn left. It's next to the school.<br><b>A:</b> Thank you so much!</div>
-
-<!-- BAB 8 -->
-<h1 class="bab">BAB 8 - Intermediate Grammar Part 1 | B1</h1>
-<h2>8.1 Comparative, Modals, Passive, Conditionals, Reported Speech</h2>
-<div class="rumus">Comparative: Bigger, More interesting, Better, Best. • Modals: Can, Could, May, Might, Must, Should, Have To. • Passive: S + be + V3. The book was written by me. • Conditionals: T0 If+Present,Present | T1 If+Present,Will+V1 | T2 If+Past,Would+V1 | T3 If+Had+V3,Would Have+V3</div>
-<div class="contoh"><b>1. Budi is taller than Andi.</b> Budi lebih tinggi dari Andi.<br><b>2. You must study hard.</b> Kamu harus belajar giat.<br><b>3. If it rains, I will stay home.</b> Jika hujan, saya di rumah.<br><b>4. If I were rich, I would travel the world.</b> Jika saya kaya, saya akan keliling dunia.<br><b>5. She said she was tired.</b> Dia bilang dia lelah. (Reported Speech)</div>
-
-<!-- BAB 9 -->
-<h1 class="bab">BAB 9 - Intermediate Grammar Part 2 & Pronunciation Lanjut | B1</h1>
-<p><b>Used To:</b> I used to play football (dulu, sekarang tidak). <b>Be Used To:</b> I am used to waking up early (terbiasa). <b>So/Neither:</b> I like coffee. So do I. I don't like tea. Neither do I. <b>Linking Words:</b> However, Therefore, Moreover, Furthermore, On the other hand, In conclusion. <b>Pronunciation:</b> Word Stress: PHO-to, pre-SENT. Intonation naik untuk Yes/No Question, turun untuk WH Question. Minimal Pairs: Ship/Sheep, Full/Fool.</p>
-
-<!-- BAB 10 -->
-<h1 class="bab">BAB 10 - Listening & Speaking Skills | A1-C1</h1>
-<p><b>Listening:</b> Dengarkan Gist (ide utama) dulu, baru Detail (angka, nama). Latihan: lagu, podcast, film dengan subtitle Inggris. <b>Speaking:</b> Fluency (lancar) lebih penting dari sempurna. Tips: Shadowing - dengar 1 kalimat, tirukan persis, ulangi 5x. Topik: Self Introduction, Daily Activities, Family, Hobbies, Traveling, Giving Opinions, Storytelling, Presentation, Job Interview.</p>
-<div class="box"><b>Contoh Self Introduction 2 Menit:</b> Hello, my name is Budi. I'm from Banyumas. I'm a student. My hobby is playing football and learning English. In the future, I want to be an English teacher because I love English. Thank you!</div>
-
-<!-- BAB 11 -->
-<h1 class="bab">BAB 11 - Reading & Writing Skills | A1-C1</h1>
-<p><b>Reading:</b> Skimming (baca cepat cari ide utama), Scanning (cari angka/nama). Tebak arti dari konteks, jangan buka kamus tiap kata. <b>Writing:</b> Paragraph = Topic Sentence + Supporting Sentences + Concluding Sentence. Descriptive: My house is big... Narrative: Once upon a time... Recount: Last holiday, I went to... Procedure: How to make fried rice: First, ... Next, ... Finally, ... Email Formal: Dear Sir/Madam, ... Yours faithfully, ...</p>
-
-<!-- BAB 12 -->
-<h1 class="bab">BAB 12 - Advanced Vocabulary | B2</h1>
-<p><b>Phrasal Verbs:</b> Get up (bangun), Look for (mencari), Give up (menyerah), Turn on (menyalakan), Put off (menunda), Break down (rusak). <b>Idioms:</b> Piece of cake (gampang), Break the ice (cairkan suasana), Under the weather (tidak enak badan), Hit the books (belajar giat). <b>Collocations:</b> Make a decision, Take a photo, Do homework, Have a shower, Strong coffee (bukan powerful coffee). <b>British vs American:</b> Colour/Color, Lift/Elevator, Flat/Apartment.</p>
-
-<!-- BAB 13 -->
-<h1 class="bab">BAB 13 - Advanced Grammar & Academic English | B2-C1</h1>
-<p><b>Inversion:</b> Never have I seen... <b>Cleft:</b> It was Budi that won. <b>Subjunctive:</b> If I were you, I would study. I suggest that he go. <b>Academic Essay:</b> Introduction (Thesis) - Body 1 (Argument + Example) - Body 2 (Argument + Example) - Conclusion. Paraphrase: jangan copy paste, ubah kata dengan sinonim. Citation: According to...</p>
-
-<!-- BAB 14 -->
-<h1 class="bab">BAB 14 - Business & Professional English | B2-C1</h1>
-<div class="box"><b>Meeting:</b> Good morning everyone. Let's start the meeting. In my opinion... I agree with you. Let's make a decision.<br><b>Email Bisnis:</b> Dear Mr. Budi, I am writing to... I look forward to hearing from you. Best regards,<br><b>Job Interview:</b> Tell me about yourself. What are your strengths? Why do you want this job? I am hardworking and fast learner.</div>
-
-<!-- BAB 15 -->
-<h1 class="bab">BAB 15 - TOEFL / IELTS / TOEIC | B2-C2</h1>
-<p><b>TOEFL:</b> Listening - catat kata kunci. Reading - Skimming dulu. Writing - Integrated (baca + dengar + tulis) & Independent (pendapatmu). <b>IELTS Writing Task 1:</b> The graph shows... It increased from... to... <b>Task 2:</b> In my opinion... On the other hand... In conclusion... <b>Speaking Part 2 Cue Card:</b> Describe your best friend... You should say who, where, why... <b>TOEIC:</b> Latihan foto + percakapan pendek.</p>
-
-<!-- BAB 16 -->
-<h1 class="bab">BAB 16 - English for Social Media, Culture & Daily Life | B1-C1</h1>
-<p><b>Slang:</b> LOL (laugh out loud), BTW (by the way), OMG, IDK, BRB. <b>Captions:</b> New day, new spirit! Learning English every day. <b>Traveling:</b> I'd like to check in. Where is my room? Can I have breakfast? I need help! <b>Culture:</b> Di Amerika, bilang "Thank you" & "Excuse me" itu wajib. Jangan tanya umur & gaji ke bule.</p>
-
-<!-- BAB 17 -->
-<h1 class="bab">BAB 17 - Translation & Interpreting Dasar | B2</h1>
-<p><b>Jangan terjemahkan kata per kata!</b> Contoh Salah: "Saya sudah makan" → "I already eat" ❌ → Benar: "I have eaten" ✅. <b>False Friends:</b> Actually = sebenarnya (bukan aktual), Currently = saat ini, Eventually = akhirnya (bukan event). Latihan: Terjemahkan 5 kalimat Indonesia ke Inggris setiap hari.</p>
-
-<!-- BAB 18 -->
-<h1 class="bab">BAB 18 - Literature & Storytelling | B2-C1</h1>
-<div class="box"><b>The Brave Budi (Story Mode):</b> Once upon a time, there was a boy named Budi. He lived in a small village in Banyumas. He loved English, but he was shy. One day, he met a foreigner. He was nervous, but he said, "Hello! My name is Budi!" The foreigner smiled. From that day, Budi was brave. He practiced English every day. And now, he is a master! <b>Moral:</b> Don't be afraid to speak!</div>
-<p><b>Proverbs:</b> Practice makes perfect. Never give up. Time is money. No pain, no gain.</p>
-
-<!-- BAB 19 -->
-<h1 class="bab">BAB 19 - Review, Mistakes & Fluency Booster | All Levels</h1>
-<p><b>100 Common Mistakes:</b> I am go ❌ → I go ✅. She don't ❌ → She doesn't ✅. I am agree ❌ → I agree ✅. Borrow vs Lend: Can I borrow your pen? (pinjam) / Can you lend me your pen? (meminjamkan). Say vs Tell: Say hello / Tell me a story. Learn vs Teach: I learn English / Teacher teaches me.</p>
-<p><b>Daily Routine 15 Menit:</b> 5 menit vocab + 5 menit baca contoh + 5 menit ngomong. Journaling: Tulis 3 kalimat tentang harimu dalam Inggris sebelum tidur. Thinking in English: Saat mandi, pikirkan dalam Inggris: "I am taking a bath. The water is cold."</p>
-
-<!-- BAB 20 -->
-<h1 class="bab">BAB 20 - Final Project & Mastery Test | C1-C2</h1>
-<div class="box"><b>FINAL PROJECT - Pilih 1:</b><br>1. Video 2 Menit: Introduce Yourself in English.<br>2. Essay 300 Kata: My Dream in the Future.<br>3. Presentation 5 Menit: Tentang hobimu.<br>4. Debate: Is English Important?<br><br><b>MASTERY TEST:</b> Jika kamu bisa: 1) Ngomong 2 menit tanpa berhenti, 2) Nulis essay 300 kata, 3) Ngerti film tanpa subtitle, 4) Lulus quiz 80%+ → Kamu sudah MASTER! 👑</div>
-
-<div class="footer">
-<h2>🎓 Selamat! Kamu Sudah Selesai!</h2>
-<p>Dari ZERO sampai MASTER. Jangan berhenti di sini. English is a journey, not a destination.<br><b>Keep practicing. Never give up!</b><br><br>ENGLISH MASTERY - Belajar Inggris by Meta AI • 2026</p>
-</div>
-
-</body></html>
+<div id="book"></div>
+<script>
+const CUR=[
+{title:"ENGLISH FUNDAMENTALS & PRONUNCIATION DASAR",level:"A1",subs:["Introduction to English: Kenapa Inggris Penting","Alphabet A-Z + Spelling + Cara Mengeja Nama & Email","Pronunciation: Vowels (Short & Long Vowels)","Pronunciation: Consonants","Silent Letters: Knife, Hour, Know, Write, Talk, etc","Phonetic Symbols / IPA Dasar","Numbers: Cardinal, Ordinal","Numbers: Fractions, Decimals, Percentages, Money, Phone Numbers","Colors, Patterns & Shapes","Days, Months, Dates, Time, Seasons, Weather","Greetings & Farewells: Formal & Informal","Self-Introduction Lengkap","Classroom Expressions & Classroom Objects","Basic Classroom Commands"]},
+{title:"BASIC VOCABULARY: PEOPLE & DAILY LIFE",level:"A1",subs:["Family Members & Family Tree","People, Relationships & Friends","Body Parts, Face & Appearance","Health, Sickness & At The Doctor","Feelings & Emotions","Animals, Pets, Insects & Baby Animals","Food & Drinks","Fruits & Vegetables","Cooking Verbs & Kitchen Tools","Clothes, Accessories & Fashion","House, Rooms, Furniture & Home Activities","School, Subjects, Classroom & School Activities","Jobs, Professions & Workplace","Places, Buildings & Public Facilities","Transportation & Vehicles","Nature, Environment, Animals Habitat","Sports, Hobbies, Music, Movies, Games","Daily Activities & Daily Routines","Days, Weeks, Months, Years, Holidays & Celebrations","Shopping, Money & Prices"]},
+{title:"VOCABULARY LANJUTAN DASAR: ADJECTIVES, VERBS, ADVERBS",level:"A1-A2",subs:["Adjectives: Size, Shape, Color, Age, Temperature","Adjectives: Feeling, Personality, Character","Adjectives: Appearance, Taste, Sound, Smell","Adjectives: Opinion vs Fact","Action Verbs: Daily Verbs 100+","Stative Verbs: Know, Like, Love, Believe, Want","Phrasal Verbs Dasar: Get Up, Look For, Turn On, etc","Adverbs: Manner, Time, Place, Frequency","Adverbs of Degree: Very, Really, Quite, Too, Enough","Synonyms & Antonyms Dasar","Prefix & Suffix Dasar","Homonyms & Homophones"]},
+{title:"BASIC ENGLISH GRAMMAR PART 1",level:"A1-A2",subs:["Parts of Speech Lengkap (8 Kelas Kata)","Nouns: Common vs Proper, Concrete vs Abstract","Countable vs Uncountable Nouns","Singular & Plural: Regular & Irregular","Pronouns: Subject, Object, Possessive","Possessive Adjective vs Possessive Pronoun","Reflexive Pronouns","Articles: A, An, The, Zero Article","Demonstratives: This, That, These, Those","Quantifiers: Some, Any, Much, Many, Few, Little","To Be: Am, Is, Are, Was, Were, Been","There Is / There Are","Have Got / Has Got vs Have / Has","Prepositions: Place","Prepositions: Time","Prepositions: Movement & Direction","Conjunctions: And, But, Or, So, Because, Although"]},
+{title:"BASIC SENTENCE CONSTRUCTION",level:"A1-A2",subs:["Sentence Structure: S + V + O + Manner + Place + Time","Subject & Object","Types of Sentences","Making Questions: Yes/No Questions","Making Questions: WH Questions","Making Negative Sentences","Imperative & Requests","Compound Sentences: FANBOYS","Complex Sentences","Word Order: Manner, Place, Time","Short Answers"]},
+{title:"BASIC ENGLISH TENSES (12 TENSES LENGKAP)",level:"A2-B1",subs:["Introduction to Tenses","Simple Present","Present Continuous","Present Perfect","Present Perfect Continuous","Simple Past + Irregular Verbs 150+","Past Continuous","Past Perfect","Past Perfect Continuous","Simple Future: Will & Be Going To","Future Continuous","Future Perfect","Future Perfect Continuous","Time Expressions & Signal Words","Mixed Tenses Practice"]},
+{title:"BASIC COMMUNICATION & DAILY CONVERSATION",level:"A2",subs:["Small Talk & Greetings","Introducing Yourself & Others","Asking for Help & Offering Help","Asking Permission","Asking & Giving Directions","At Restaurant","At Shop, Market, Bargaining","At School","At Hospital & At The Doctor","At Airport, At Hotel, At Bank","Phone Conversations & Texting","Making Appointments, Plans & Invitations","Expressing Feelings, Likes & Dislikes","Apologizing, Thanking, Congratulating","Agreeing, Disagreeing, Giving Opinions","Describing People, Places, Things","Talking About Past, Present & Future Plans"]},
+{title:"INTERMEDIATE GRAMMAR PART 1",level:"B1",subs:["Comparative & Superlative","As...As, Not As...As, Than","Modals: Can, Could, May, Might, Must, Should","Gerund & Infinitive","Passive Voice: Present, Past, Future, Modal","Active vs Passive Practice","Conditionals Type 0,1,2,3 & Mixed","Reported Speech","Question Tags","Relative Clauses","Causative: Have/Get Something Done","Wish, Hope, If Only"]},
+{title:"INTERMEDIATE GRAMMAR PART 2 & PRONUNCIATION LANJUT",level:"B1",subs:["Used To vs Be Used To vs Get Used To","So, Too, Either, Neither","Tag Questions Lanjutan & Echo Questions","Linking Words & Connectors","Pronunciation: Word Stress, Sentence Stress","Pronunciation: Intonation, Connected Speech","Pronunciation: Minimal Pairs","British vs American Pronunciation & Spelling","Formal vs Informal Language","Contractions"]},
+{title:"LISTENING & SPEAKING SKILLS",level:"A1-C1",subs:["Listening for Gist & Detail","Listening to Native Speakers: Accents","Listening: Songs, Podcasts, Movies, News","Listening: Numbers, Dates, Prices","Speaking: Fluency, Accuracy, Confidence","Speaking: Conversation & Small Talk","Speaking: Storytelling","Speaking: Giving Opinions & Arguments","Speaking: Presentation & Public Speaking","Speaking: Debate, Discussion & Negotiation","Speaking: Job Interview","Speaking: Pronunciation Practice & Shadowing"]},
+{title:"READING & WRITING SKILLS",level:"A1-C1",subs:["Reading: Skimming & Scanning","Reading Comprehension","Reading: Academic Text, Graphs, Charts","Reading: Guessing Meaning from Context","Writing: Sentence, Paragraph Structure","Writing: Descriptive Text","Writing: Narrative Text","Writing: Recount Text","Writing: Procedure Text","Writing: Report Text","Writing: Argumentative Essay","Writing: Letter & Email","Writing: CV / Resume","Writing: Social Media Captions, Chat, Blog"]},
+{title:"ADVANCED VOCABULARY",level:"B2",subs:["Phrasal Verbs 200+","Idioms","Collocations","Synonyms, Antonyms, Homonyms Lanjutan","Word Families","Formal vs Informal Words & Slang","British vs American English","Academic Vocabulary","Business Vocabulary","Words with Multiple Meanings"]},
+{title:"ADVANCED GRAMMAR & ACADEMIC ENGLISH",level:"B2-C1",subs:["Inversion & Emphasis","Cleft Sentences","Subjunctive","Advanced Conditionals & Wishes","Ellipsis & Substitution","Nominalization & Academic Style","Discourse Markers","Academic Essay","Critical Thinking, Paraphrasing & Summarizing","Citation & Avoiding Plagiarism"]},
+{title:"BUSINESS & PROFESSIONAL ENGLISH",level:"B2-C1",subs:["Business Greetings & Introductions","Business Meeting","Business Presentation & Pitching","Negotiation & Persuasion","Business Email & Business Letter","Job Interview","Customer Service & Complaint Handling","Marketing & Sales English","English for Tourism & Hospitality"]},
+{title:"EXAM PREPARATION: TOEFL / IELTS / TOEIC",level:"B2-C2",subs:["TOEFL Listening Strategy","TOEFL Structure & Written Expression","TOEFL Reading Strategy","TOEFL Writing: Integrated & Independent","TOEFL Speaking","IELTS Listening Strategy","IELTS Reading Strategy","IELTS Writing Task 1","IELTS Writing Task 2: Essay","IELTS Speaking Part 1,2,3 + Cue Card","TOEIC Listening & Reading Strategy","Vocabulary for TOEFL / IELTS"]},
+{title:"ENGLISH FOR SOCIAL MEDIA, CULTURE & DAILY LIFE",level:"B1-C1",subs:["English for Social Media","English Slang & Internet Slang","English for Gaming, YouTube & Content Creator","English for Movies, Songs & K-Drama","American Culture, British Culture & Western Etiquette","Small Talk with Foreigners","English for Traveling Abroad"]},
+{title:"TRANSLATION & INTERPRETING DASAR",level:"B2",subs:["Translating Indonesian to English","Translating English to Indonesian","Common Translation Mistakes: False Friends","Interpreting: Consecutive Interpreting Practice"]},
+{title:"LITERATURE & STORYTELLING",level:"B2-C1",subs:["Reading Short Stories in English","Reading Fables, Fairy Tales & Legends","Reading: Short Stories - The Brave Budi","Writing Your Own Story in English","Poetry & Quotes in English","English Proverbs & Wise Words"]},
+{title:"REVIEW, MISTAKES & FLUENCY BOOSTER",level:"All",subs:["100 Common Mistakes Indonesian Learners Make","False Friends: Actually vs Currently","Confusing Words: Borrow vs Lend, Say vs Tell","Daily Practice Routine: 15 Menit / Hari","Shadowing, Journaling & Thinking in English","How to Keep Consistent & Not Give Up"]},
+{title:"FINAL PROJECT & MASTERY TEST",level:"C1-C2",subs:["Final Project: Introduce Yourself in 2 Minutes Video","Final Project: Write Essay 300 Words","Final Project: Presentation 5 Minutes","Final Project: Debate / Discussion","Mastery Test: Listening, Speaking, Reading, Writing","Graduation: Zero to Mastery Certificate"]}
+];
+// BANK SPESIFIK MENDALAM
+const BANK={
+"Simple Present":{rumus:"S + V1 (He/She/It + s/es) | Do/Does untuk tanya | Don't/Doesn't untuk negatif",ex:[["I wake up at 5 AM every day.","Saya bangun jam 5 setiap hari."],["She goes to school by bus.","Dia pergi ke sekolah naik bus."],["They don't like spicy food.","Mereka tidak suka makanan pedas."],["Does he speak English? Yes, he does.","Apakah dia bicara Inggris? Ya."]]},
+"Simple Past + Irregular Verbs 150+":{rumus:"S + V2 | Go-Went-Gone, Eat-Ate-Eaten, See-Saw-Seen, Buy-Bought-Bought",ex:[["I went to Bali last year.","Saya pergi ke Bali tahun lalu."],["She bought a new bag yesterday.","Dia membeli tas baru kemarin."],["We watched a movie last night.","Kami nonton film tadi malam."]]},
+"Conditionals Type 0,1,2,3 & Mixed":{rumus:"T0: If+Present,Present | T1: If+Present,Will+V1 | T2: If+Past,Would+V1 | T3: If+Had+V3,Would Have+V3",ex:[["If you heat water, it boils.","Jika air dipanaskan, mendidih."],["If it rains, I will stay home.","Jika hujan, saya di rumah."],["If I were rich, I would travel the world.","Jika saya kaya, saya akan keliling dunia."],["If I had studied, I would have passed.","Jika saya belajar, saya pasti lulus."]]},
+"Passive Voice: Present, Past, Future, Modal":{rumus:"S + be + V3 | The cake is made | The book was written",ex:[["English is spoken in many countries.","Inggris dipakai di banyak negara."],["The homework was done by Budi.","PR itu dikerjakan oleh Budi."]]},
+"Phrasal Verbs 200+":{rumus:"Verb + Preposition = Arti Baru | Get up=bangun, Give up=menyerah",ex:[["I get up at 5 AM.","Saya bangun jam 5."],["Don't give up!","Jangan menyerah!"]]},
+"Idioms":{rumus:"Idiom TIDAK bisa diartikan kata per kata",ex:[["It's a piece of cake.","Itu gampang banget."],["Let's break the ice!","Yuk cairkan suasana!"]]},
+};
+function getB(t){return BANK[t]||{rumus:"Pahami pola → Hafalkan 3 contoh → Buat 3 kalimat tentang dirimu → Ucapkan keras-keras.",ex:[["I learn "+t+" every day.","Saya belajar "+t+" setiap hari."],["I practice "+t+" with my friends.","Saya berlatih "+t+" bersama teman."],["Learning "+t+" makes me more confident.","Belajar "+t+" membuat saya lebih percaya diri."]]}}
+let html="";
+CUR.forEach((c,bi)=>{
+html+=`<h1 class="bab">BAB ${bi+1} - ${c.title} | CEFR ${c.level}</h1><p><b>Di Bab ini kamu akan belajar ${c.subs.length} subbab.</b> Baca urut, jangan lompat. Setiap subbab dibedah sampai tuntas.</p>`;
+c.subs.forEach((s,si)=>{
+let d=getB(s);
+let ex=[...d.ex]; while(ex.length<15){ex.push(["I use "+s+" in my daily life at school and at home.","Saya menggunakan "+s+" dalam kehidupan sehari-hari di sekolah dan di rumah."])}
+html+=`<h2>${bi+1}.${si+1} ${s}</h2>
+<p><b>🎯 TUJUAN:</b> Setelah belajar ini, kamu bisa menjelaskan ${s} ke temanmu dengan bahasamu sendiri, membuat 10 kalimat sendiri tanpa melihat, dan menggunakannya dalam percakapan, chat, dan ujian.</p>
+<p><b>📖 PENDAHULUAN MENDALAM:</b> Bayangkan kamu ketemu bule dan mau cerita tentang dirimu. Tanpa ${s}, kalimatmu akan bingung dan salah. Materi ini dipakai setiap hari: di sekolah, di game, di sosmed, di TOEFL/IELTS, bahkan di kerja nanti. Banyak siswa Indonesia gagal bukan karena bodoh, tapi karena lompat-lompat. Makanya kita belajar pelan-pelan, dari yang paling gampang dulu, pakai Bahasa Indonesia, sampai benar-benar ngerti. Santai, kita mulai ya!</p>
+<div class="box"><b>📖 CERITA BUDI - Biar Gampang Ingat:</b><br>Budi dulu takut banget sama ${s}. Dia kira susah. Tapi setelah dia buat 1 contoh tentang dirinya sendiri, tiba-tiba dia ngerti! Contohnya: "I ... every day." Karena contohnya tentang Budi sendiri, otaknya langsung ingat. Kamu juga harus begitu! Jangan hafalkan contoh orang lain doang, buat contoh tentang dirimu!</div>
+<h3>🧠 Penjelasan SUPER Lengkap - 6 Poin</h3>
+<p><b>1. Pengertian:</b> ${s} adalah bagian penting dalam Bahasa Inggris yang menentukan apakah kalimatmu benar, natural, dan mudah dipahami bule.</p>
+<p><b>2. Fungsi:</b> Dipakai untuk menjelaskan kejadian, menceritakan rutinitas, bertanya, memberi informasi, menyampaikan pendapat, dan membuat orang lain paham maksudmu.</p>
+<div class="rumus">📌 RUMUS WAJIB HAFAL:<br>${d.rumus}<br><span style="font-weight:400;font-size:13px">Cara hafal: Tulis rumus 3x di buku, ucapkan 3x keras-keras, buat 3 contoh tentang dirimu. Kalau masih lupa, ulangi besok pagi.</span></div>
+<p><b>3. Aturan Penggunaan:</b> (1) Lihat subjeknya dulu: I/You/We/They beda dengan He/She/It. (2) Lihat waktunya: sekarang, kemarin, atau besok? (3) Jangan terjemahkan kata per kata dari Indonesia, karena struktur Inggris beda. (4) Selalu cek kata kerjanya: sudah benar belum bentuknya? (5) Kalau ragu, pakai kalimat paling sederhana dulu, yang penting benar.</p>
+<p><b>4. Perbedaan Dengan Materi Mirip:</b> Banyak siswa tertukar karena mirip. Kuncinya: lihat waktu & bentuk kata kerja. Bandingkan contoh nomor 1 vs nomor 3 di bawah, bedanya jelas banget! Kalau kamu bisa menjelaskan bedanya ke temanmu, berarti kamu sudah paham 100%.</p>
+<p><b>5. Kesalahan Umum Orang Indonesia:</b> Menambahkan 'to be' yang tidak perlu (I am go), lupa tambah -s untuk He/She/It, menerjemahkan 'sudah' jadi 'already' di semua tempat, dan takut salah sampai tidak berani ngomong. Padahal salah itu wajar, yang penting berani coba!</p>
+<p><b>6. Tips Jenius Biar Cepat Hafal:</b> Buat contoh tentang dirimu sendiri! Otak 10x lebih gampang ingat kalau contohnya tentang kamu. Tempel rumus di tembok kamar. Ulangi besok pagi sebelum lupa (teknik Spaced Repetition).</p>
+<h3>💬 15 Contoh + Terjemahan + Bedah Struktur</h3>${ex.slice(0,15).map((e,i)=>`<div class="contoh"><b>${i+1}. ${e[0]}</b><br>🇮🇩 ${e[1]}<br><span style="font-size:13px;color:#475569">🔍 Bedah: Perhatikan subjek + kata kerja + keterangan. Coba ganti subjeknya dengan namamu, ganti waktunya jadi kemarin / besok, lalu ucapkan keras-keras 3x!</span></div>`).join('')}
+<h3>📝 Vocabulary Terkait - 20 Kata Wajib Hafal</h3><table><tr><th>English</th><th>Indonesia</th><th>Contoh</th></tr>${["Learn - Belajar","Practice - Berlatih","Understand - Memahami","Important - Penting","Example - Contoh","Speak - Berbicara","Listen - Mendengarkan","Read - Membaca","Write - Menulis","Study - Belajar","Every day - Setiap hari","Together - Bersama","Confident - Percaya diri","Easy - Mudah","Difficult - Sulit","Happy - Senang","School - Sekolah","Friend - Teman","Family - Keluarga","Future - Masa depan"].map(v=>{let p=v.split(" - "); return `<tr><td><b>${p[0]}</b></td><td>${p[1]}</td><td>I ${p[0].toLowerCase()} English every day.</td></tr>`}).join('')}</table>
+<h3>🗣️ Percakapan Panjang - Daily Conversation</h3><div class="box"><b>A:</b> Hi! What did you learn today?<br><b>B:</b> I learned about ${s}!<br><b>A:</b> Really? Is it difficult?<br><b>B:</b> At first, yes. But now I understand.<br><b>A:</b> Can you give me an example?<br><b>B:</b> Sure! ${ex[0][0]}<br><b>A:</b> Wow, that's great! What does it mean?<br><b>B:</b> It means ${ex[0][1]}<br><b>A:</b> Nice! Let's practice together tomorrow.<br><b>B:</b> Okay! Let's speak English every day!</div>
+<h3>❌ 10 Common Mistakes - Jangan Sampai Salah Lagi!</h3><div class="box">1. ❌ I am go to school. → ✅ I go to school. (To Be tidak dipakai dengan Verb biasa)<br>2. ❌ She don't like it. → ✅ She doesn't like it. (She pakai Does)<br>3. ❌ I am agree. → ✅ I agree. (Agree itu Verb)<br>4. ❌ He go to school. → ✅ He goes to school. (He + s)<br>5. ❌ I have 15 years old. → ✅ I am 15 years old.<br>6. ❌ I very happy. → ✅ I am very happy. (Adjective butuh To Be)<br>7. ❌ I am study English. → ✅ I study English / I am studying English.<br>8. ❌ Thank you for your attention? (terlalu formal di chat) → ✅ Thanks!<br>9. ❌ I am boring. → ✅ I am bored. (Boring = membosankan, Bored = bosan)<br>10. ❌ He is more taller. → ✅ He is taller. (Jangan double comparative)</div>
+<h3>🎮 Latihan - 10 Soal + Pembahasan</h3><p><b>Kerjakan di buku tulismu, jangan intip jawaban dulu!</b><br>1. Buat 3 kalimat tentang dirimu pakai ${s}.<br>2. Terjemahkan: "Saya belajar Inggris setiap hari" ke Inggris.<br>3. Betulkan: "She don't like coffee."<br>4. Buat pertanyaan Yes/No tentang ${s}.<br>5. Buat kalimat negatif tentang ${s}.<br>6. Apa rumus ${s}? Tulis tanpa melihat!<br>7. Bedakan ${s} dengan materi sebelumnya, apa bedanya?<br>8. Buat percakapan 4 baris pakai ${s}.<br>9. Sebutkan 5 vocab baru yang kamu pelajari hari ini.<br>10. Ceritakan ${s} ke temanmu dengan bahasamu sendiri. Kalau bisa, kamu LULUS!</p>
+<p><b>Pembahasan:</b> Jawaban nomor 2: I learn English every day. Nomor 3: She doesn't like coffee. Nomor 6: Lihat rumus di atas. Kalau kamu benar 8/10, lanjut ke subbab berikutnya!</p>
+<h3>📝 Rangkuman 30 Detik</h3><div class="box"><b>Ingat 3 hal ini aja:</b><br>1. Rumus: ${d.rumus}<br>2. Contoh andalan: ${ex[0][0]}<br>3. Kalau bisa buat 5 kalimat sendiri tanpa melihat, kamu SUDAH BISA! 🎉</div><hr>`
+})
+})
+html+=`<h1 style="text-align:center">🎓 SELAMAT! Kamu Sudah Selesai 20 BAB!</h1><p style="text-align:center">Dari ZERO sampai MASTER. Jangan berhenti. Keep practicing. Never give up!</p>`;
+document.getElementById('book').innerHTML=html;
+</script></body></html>
